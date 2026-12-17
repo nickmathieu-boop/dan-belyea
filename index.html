@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dan Belyea: Job Training and Good Work for Maine</title>
+<meta name="robots" content="noindex">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://nickmathieu-boop.github.io/dan-belyea/">
+<meta property="og:title" content="Dan Belyea: Putting Maine to work">
+<meta property="og:description" content="Job training and good work, in every corner of Maine.">
+<meta property="og:image" content="https://nickmathieu-boop.github.io/dan-belyea/images/preview.jpg">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="description" content="Dan Belyea leads short-term job training at Maine's community colleges. See the fight and the results, hear Maine Ideas, and reach Dan.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23070B14'/%3E%3Ccircle cx='16' cy='16' r='7' fill='%23FFE2B0'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anton&family=Public+Sans:wght@400;600;800&display=swap">
+<link rel="stylesheet" href="css/tokens.css">
+<link rel="stylesheet" href="css/main.css">
+<script src="js/site-menu.js" defer></script>
+<script src="js/maine-geometry.js" defer></script>
+<script src="js/light-map.js" defer></script>
+<script src="js/poster-scenes.js" defer></script>
+<script src="js/light-thread.js" defer></script>
+<script src="js/portrait-light.js" defer></script>
+<script src="js/climb-to-100000.js" defer></script>
+<script src="js/every-path-ends-here.js" defer></script>
+</head>
+<body>
+
+<header class="bar" id="bar">
+  <a class="wordmark" href="#top">DAN BELYEA<span class="name-light" aria-hidden="true"></span></a>
+  <button class="menu-btn" type="button" aria-expanded="false" aria-controls="menu" data-open="Menu" data-close="Close">Menu</button>
+  <nav class="menu" id="menu" aria-label="Menu">
+    <a href="#stand" style="--i:0">The fight</a>
+    <a href="#about" style="--i:1">The story</a>
+    <a href="#numbers" style="--i:2">Results</a>
+    <a href="#podcast" style="--i:3">Podcast</a>
+    <a href="#service" style="--i:4">Service</a>
+    <a href="#start" style="--i:5">Get started</a>
+    <a href="#reach" style="--i:6">Contact</a>
+  </nav>
+</header>
+
+<div class="mapstage" id="top">
+  <canvas class="mapstage__canvas" id="lightmap" role="img" aria-label="Map of Maine made of light. Towns light up one by one, joined by paths of light, until the whole state glows."></canvas>
+
+  <section class="hero" aria-labelledby="hero-name">
+    <div class="hero__copy">
+      <h1 class="hero__name" id="hero-name" style="--i:1">DAN BELYEA<span class="name-light" aria-hidden="true"></span></h1>
+      <p class="hero__headline" style="--i:2"><span>Putting Maine</span> <span class="hot">to work.</span></p>
+      <p class="hero__lead" style="--i:3">Chief workforce development officer, Maine Community College System</p>
+      <div class="hero__actions" style="--i:4">
+        <a class="btn btn--hot" href="#start">Get started</a>
+        <a class="btn" href="mailto:dbelyea@mainecc.edu">Email Dan</a>
+      </div>
+      <a class="hero__scroll" href="#stand" style="--i:5">See the fight</a>
+    </div>
+    <p class="map-hint" data-hint-mouse="Point to a town. Hold to light them all." data-hint-touch="Tap a town. Hold to light them all.">Point to a town. Hold to light them all.</p>
+  </section>
+
+  <section class="signature" id="signature">
+    <p class="signature__end"><span>Every light</span> <span>a town.</span> <span>Every path</span> <span>a way in</span> <span>to work.</span></p>
+    <button class="signature__replay" type="button" id="replay">Replay the light</button>
+  </section>
+</div>
+
+<main class="litpath" id="litpath">
+  <svg class="litpath__svg" aria-hidden="true" focusable="false">
+    <path class="litpath__ghost" d=""/>
+    <path class="litpath__glow" d=""/>
+    <path class="litpath__line" d=""/>
+    <circle class="litpath__spark" r="5" cx="-20" cy="-20"/>
+  </svg>
+
+  <section class="stand" id="stand" aria-labelledby="stand-title">
+    <p class="eyebrow stand__eyebrow" id="stand-title">The fight</p>
+
+    <article class="poster poster--1">
+      <span class="node" data-node></span>
+      <h2 class="cut" aria-label="Tuition shouldn't stop you.">
+        <span class="cut__word" aria-hidden="true">
+          <span class="cut__half cut__half--top">TUITION</span><span class="cut__half cut__half--low">TUITION</span>
+          <svg class="cut__beam" viewBox="0 0 100 100" preserveAspectRatio="none"><path class="cut__haze" d="M-20 65.3 L120 34.7"/><path class="cut__glow" d="M-20 65.3 L120 34.7"/><path class="cut__core" d="M-20 65.3 L120 34.7"/></svg>
+          <span class="cut__spark"></span>
+        </span>
+        <span class="cut__rest" aria-hidden="true"><span>SHOULDN'T</span> <span class="hot">STOP YOU.</span></span>
+      </h2>
+      <ul class="cut__facts">
+        <li data-reveal><strong>Training at low or no cost.</strong></li>
+        <li data-reveal><strong>Straight to a job.</strong></li>
+        <li data-reveal><strong>Or on to a degree.</strong></li>
+      </ul>
+    </article>
+
+    <article class="poster poster--2">
+      <h2 class="wayin" aria-label="A way in.">
+        <span class="wayin__a" aria-hidden="true">A WAY </span><span class="wayin__b" aria-hidden="true"><span class="idoor"><span class="idoor__floor"></span><span class="idoor__light"></span><span class="idoor__leaf"></span><span class="node" data-node></span></span>N.</span>
+      </h2>
+      <p class="wayin__for" data-reveal>For people who need skills. <span>For employers who need people.</span></p>
+    </article>
+
+    <article class="poster poster--3">
+      <span class="node" data-node></span>
+      <h2 class="poster__line" data-slam-words><span class="hot">NO TOWN</span> LEFT IN THE DARK.</h2>
+      <p class="poster__body" data-reveal>From Portland to Fort Kent: good work, and the training to get it.</p>
+      <ul class="towns" aria-label="Towns across Maine, lighting up one by one">
+        <li style="--n:0;--h:46%"><span class="towns__beam" aria-hidden="true"></span><span class="towns__name">Kittery</span></li><li style="--n:1;--h:64%"><span class="towns__beam" aria-hidden="true"></span><span class="towns__name">Portland</span></li><li style="--n:2;--h:38%"><span class="towns__beam" aria-hidden="true"></span><span class="towns__name">Lewiston</span></li><li style="--n:3;--h:82%"><span class="towns__beam" aria-hidden="true"></span><span class="towns__name">Rangeley</span></li><li style="--n:4;--h:56%"><span class="towns__beam" aria-hidden="true"></span><span class="towns__name">Augusta</span></li><li style="--n:5;--h:72%"><span class="towns__beam" aria-hidden="true"></span><span class="towns__name">Bangor</span></li><li style="--n:6;--h:44%"><span class="towns__beam" aria-hidden="true"></span><span class="towns__name">Machias</span></li><li style="--n:7;--h:90%"><span class="towns__beam" aria-hidden="true"></span><span class="towns__name">Millinocket</span></li><li style="--n:8;--h:60%"><span class="towns__beam" aria-hidden="true"></span><span class="towns__name">Presque Isle</span></li><li style="--n:9;--h:76%"><span class="towns__beam" aria-hidden="true"></span><span class="towns__name">Fort Kent</span></li>
+      </ul>
+      <div class="poster__rake" aria-hidden="true"></div>
+    </article>
+  </section>
+
+  <section class="about" id="about" aria-labelledby="about-title">
+    <div class="about__text">
+      <p class="eyebrow" id="about-title">The story</p>
+      <h2 class="about__heading" data-slam-words>COMMUNITY COLLEGE GRAD.<br>STILL OPENING <span class="hot">DOORS.</span></h2>
+      <ol class="story">
+        <li data-reveal><span class="story__when">EMCC grad</span><span class="story__what">Associate's degree, Eastern Maine Community College</span></li>
+        <li data-reveal><span class="story__when">36 years in</span><span class="story__what">All in Maine's community colleges, and once a director at EMCC</span></li>
+        <li data-reveal><span class="story__when">Since 2020</span><span class="story__what">Leading short-term job training for the whole system</span></li>
+      </ol>
+    </div>
+    <figure class="portrait" id="portrait" data-src="images/dan-belyea.jpg" data-alt="Daniel Belyea">
+      <span class="node" data-node></span>
+      <div class="portrait__plate" role="img" aria-label="Daniel Belyea"><span class="portrait__tag">Photo of Dan</span></div>
+      <div class="portrait__light" aria-hidden="true"></div>
+    </figure>
+  </section>
+
+  <section class="climb" id="numbers" aria-labelledby="numbers-title">
+    <div class="climb__head">
+      <span class="node" data-node></span>
+      <p class="eyebrow" id="numbers-title">The results</p>
+      <h2 class="climb__heading" data-slam-words>THE GOAL WAS BIG. <span class="hot">THEY BEAT IT.</span></h2>
+    </div>
+    <div class="climb__body">
+      <div class="climb__stage">
+        <svg class="climb__map" id="climbmap" viewBox="0 0 300 420" aria-hidden="true"></svg>
+        <p class="climb__key">Each light is 1,000 people trained</p>
+      </div>
+      <ol class="climb__steps">
+        <li class="step" data-step="1" data-lit="0" data-goal="24">
+          <p class="step__when">The goal</p>
+          <h3 class="step__fig">TRAIN 24,000 PEOPLE IN FOUR YEARS.</h3>
+          <p class="step__text">The Harold Alfond Foundation gave $15.5 million to help.</p>
+        </li>
+        <li class="step" data-step="2" data-lit="26" data-goal="24">
+          <p class="step__when">What they did</p>
+          <h3 class="step__fig">26,000.<br>A YEAR EARLY.</h3>
+        </li>
+        <li class="step" data-step="grant" data-lit="26" data-goal="0" data-charge>
+          <p class="step__when">So the foundation came back with</p>
+          <h3 class="step__fig">$75.5 MILLION MORE.</h3>
+          <p class="step__text">The largest grant in the system's history.</p>
+        </li>
+        <li class="step" data-step="4" data-lit="31" data-goal="100">
+          <p class="step__when">The next goal</p>
+          <h3 class="step__fig">100,000<br>BY 2030.</h3>
+          <p class="step__text">31,000 were trained by July 2025.</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="quote" id="quote">
+    <span class="node" data-node></span>
+    <figure class="quote__frame" tabindex="0">
+      <blockquote class="quote__text" data-quote>"This is workforce training at the scale and speed Maine needs."</blockquote>
+      <figcaption class="quote__source">Dan Belyea, July 2025</figcaption>
+    </figure>
+  </section>
+
+  <section class="podcast" id="podcast" aria-labelledby="podcast-title">
+    <span class="node" data-node></span>
+    <div class="podcast__signal">
+      <span class="ring" style="--i:0" aria-hidden="true"></span><span class="ring" style="--i:1" aria-hidden="true"></span><span class="ring" style="--i:2" aria-hidden="true"></span><span class="ring" style="--i:3" aria-hidden="true"></span><span class="ring" style="--i:4" aria-hidden="true"></span>
+      <div class="wave" aria-hidden="true"></div>
+      <button class="signal__core" type="button" aria-label="MAINE IDEAS"></button>
+    </div>
+    <div class="podcast__copy" data-reveal>
+      <p class="eyebrow">The podcast</p>
+      <h2 class="podcast__title" id="podcast-title">MAINE IDEAS</h2>
+      <p class="podcast__lead">Dan's show about solving Maine's workforce problems.</p>
+      <a class="btn btn--hot btn--glow btn--big" href="https://open.spotify.com/show/3sI9zidw6CbmuNpeYmcAy9" target="_blank" rel="noopener">Listen on Spotify</a>
+    </div>
+  </section>
+
+  <section class="service" id="service" aria-labelledby="service-title">
+    <div class="service__head">
+      <span class="node" data-node></span>
+      <p class="eyebrow" id="service-title">The boards</p>
+      <h2 class="service__heading" data-slam-words>THREE BOARDS. <span class="hot">ONE MAINE.</span></h2>
+    </div>
+    <ol class="steps">
+      <li class="duty" tabindex="0" style="--i:0"><p class="duty__role">Serves on</p><h3 class="duty__name">State Workforce Board</h3></li>
+      <li class="duty" tabindex="0" style="--i:1"><p class="duty__role">Vice chair</p><h3 class="duty__name">Board of Coastal Enterprises, Inc. (CEI)</h3></li>
+      <li class="duty" tabindex="0" style="--i:2"><p class="duty__role">Chair</p><h3 class="duty__name">Board of Visitors, Long Creek Youth Development Center</h3></li>
+    </ol>
+  </section>
+
+  <section class="turn" id="start" aria-labelledby="turn-title">
+    <span class="node turn__node" data-node></span><span class="node turn__node turn__node--low" data-node></span>
+    <h2 class="turn__title" id="turn-title" data-slam-words>YOUR <span class="hot">TURN.</span></h2>
+    <ul class="turn__list">
+      <li><a class="go" style="--i:0" href="https://www.mccs.me.edu/workforce-training/for-students/" target="_blank" rel="noopener"><span class="go__big">Get trained</span><svg class="go__arrow" viewBox="0 0 100 60" aria-hidden="true"><path d="M2 30H92M66 5l27 25-27 25"/></svg><span class="go__small">Short-term programs at Maine's community colleges</span></a></li>
+      <li><a class="go" style="--i:1" href="https://www.mccs.me.edu/workforce-training/for-employers/compact-training-funding/" target="_blank" rel="noopener"><span class="go__big">Train your team</span><svg class="go__arrow" viewBox="0 0 100 60" aria-hidden="true"><path d="M2 30H92M66 5l27 25-27 25"/></svg><span class="go__small">Join the Compact. It's free, with up to $1,200 matched per frontline worker</span></a></li>
+      <li><a class="go" style="--i:2" href="https://www.mccs.me.edu/workforce-training/for-students/#Alfond_Scholarship" target="_blank" rel="noopener"><span class="go__big">Go for a degree</span><svg class="go__arrow" viewBox="0 0 100 60" aria-hidden="true"><path d="M2 30H92M66 5l27 25-27 25"/></svg><span class="go__small">The Alfond scholarship: college classes at half the cost, for working Mainers</span></a></li>
+    </ul>
+  </section>
+
+  <section class="reach" id="reach" aria-labelledby="reach-title">
+    <canvas class="reach__canvas" id="converge" aria-hidden="true"></canvas>
+    <div class="reach__inner">
+      <p class="eyebrow eyebrow--center" id="reach-title">Reach Dan</p>
+      <h2 class="reach__heading" data-slam-words>EVERY PATH LEADS HERE.</h2>
+      <p class="reach__lead" data-reveal>Email or call him directly.</p>
+      <div class="reach__point">
+        <span class="node node--final" data-node></span>
+        <div class="way">
+          <p class="way__label">Email</p>
+          <p class="way__value" id="v-email">dbelyea@mainecc.edu</p>
+          <div class="way__actions">
+            <a class="btn btn--hot" href="mailto:dbelyea@mainecc.edu">Email Dan</a>
+            <button class="btn" type="button" data-copy="#v-email">Copy email</button>
+          </div>
+        </div>
+        <div class="way">
+          <p class="way__label">Phone</p>
+          <p class="way__value" id="v-phone">(207) 629-4030</p>
+          <div class="way__actions">
+            <a class="btn btn--hot" href="tel:+12076294030">Call Dan</a>
+            <button class="btn" type="button" data-copy="#v-phone">Copy number</button>
+          </div>
+        </div>
+      </div>
+      <div class="bio" data-reveal>
+        <p class="way__label">Bio for press and events</p>
+        <p class="bio__text" id="v-bio">Daniel Belyea is chief workforce development officer of the Maine Community College System, since April 2020. He leads its Harold Alfond Center for the Advancement of Maine's Workforce, which coordinates all the short-term job training at Maine's community colleges. He hosts the Maine Ideas podcast.</p>
+        <button class="btn" type="button" data-copy="#v-bio">Copy bio</button>
+      </div>
+      <div class="share">
+        <button class="btn btn--light" type="button" id="share">Share this page</button>
+      </div>
+    </div>
+    <p class="status" id="status" role="status" aria-live="polite" data-copied="Copied." data-failed="Couldn't copy. Select the text and copy it instead." data-link="Link copied. Send it to someone."></p>
+  </section>
+</main>
+
+<footer class="foot">
+  <p class="foot__name">DAN BELYEA<span class="name-light" aria-hidden="true"></span></p>
+  <a class="foot__top" href="#top">Back to top</a>
+  <p class="foot__line">Workforce development, Maine.</p>
+  <p class="foot__copy">© <span data-year></span> Daniel Belyea</p>
+</footer>
+
+</body>
+</html>
